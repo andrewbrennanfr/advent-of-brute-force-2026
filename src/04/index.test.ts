@@ -1,0 +1,49 @@
+import { part01, part02 } from "./"
+import input from "./input.txt"
+import { describe, expect, test } from "bun:test"
+
+describe("part01", () => {
+    test("example", () => {
+        expect(
+            part01(`
+rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???
+`),
+        ).toEqual(16)
+    })
+
+    test("input", () => {
+        expect(part01(input)).toEqual(8046)
+    })
+})
+
+describe("part02", () => {
+    test("example", () => {
+        expect(
+            part02(`
+rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+`),
+        ).toEqual(16)
+    })
+
+    test("input", () => {
+        expect(part02(input)).toEqual(1855)
+    })
+})
